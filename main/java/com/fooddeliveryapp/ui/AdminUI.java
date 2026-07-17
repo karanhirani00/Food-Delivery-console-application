@@ -289,6 +289,7 @@ public class AdminUI {
                 break;
             case 5:
                 category = Category.DRINK;
+
                 break;
             case 6:
                 category = Category.DESSERT;

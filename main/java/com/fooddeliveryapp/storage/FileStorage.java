@@ -30,7 +30,7 @@ public class FileStorage {
 
         } catch (IOException e) {
             System.err.println("Error saving data: " + e.getMessage());
-            e.printStackTrace();
+
         }
     }
 

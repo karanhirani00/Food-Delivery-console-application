@@ -1,10 +1,10 @@
 package com.fooddeliveryapp.service.impl;
 
 import com.fooddeliveryapp.enums.OrderStatus;
-import com.fooddeliveryapp.enums.Role;
+
 import com.fooddeliveryapp.model.menu.MenuItem;
 import com.fooddeliveryapp.model.order.Order;
-import com.fooddeliveryapp.model.user.Admin;
+
 import com.fooddeliveryapp.model.user.Customer;
 import com.fooddeliveryapp.model.user.DeliveryAgent;
 import com.fooddeliveryapp.model.user.User;
@@ -14,7 +14,7 @@ import com.fooddeliveryapp.storage.DataStore;
 import java.util.ArrayList;
 import java.util.List;
 
-import static com.fooddeliveryapp.enums.Role.CUSTOMER;
+
 
 public class AdminServiceImpl implements IAdminService {
 

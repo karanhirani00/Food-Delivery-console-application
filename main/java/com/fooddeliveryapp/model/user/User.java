@@ -11,7 +11,7 @@ abstract  public  class User implements Serializable {
         private String email;
         private String phone;
         private String password;
-        public   static int counter = 0;
+        public  static int counter = 0;
         private Role role;
 
         public User()

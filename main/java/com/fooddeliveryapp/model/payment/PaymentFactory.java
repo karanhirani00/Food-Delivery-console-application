@@ -8,6 +8,7 @@ public class PaymentFactory {
         return switch (method) {
             case UPI -> new UpiPayment();
             case CASH -> new CashPayment();
+
         };
     }
 }

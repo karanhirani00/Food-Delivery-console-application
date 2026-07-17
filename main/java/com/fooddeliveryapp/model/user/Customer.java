@@ -20,9 +20,7 @@ public class Customer extends User {
         super();
 
         this.cart = new Cart(this);
-
         this.addresses = new ArrayList<>();
-
         this.orders = new ArrayList<>();
 
     }

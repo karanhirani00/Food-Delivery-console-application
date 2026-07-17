@@ -15,17 +15,9 @@ public class AuthController {
 
     }
 
-    public Customer registerCustomer(String name,
-                                     String email,
-                                     String phone,
-                                     String password) {
+    public Customer registerCustomer(String name, String email, String phone, String password) {
 
-        return authService.registerCustomer(
-                name,
-                email,
-                phone,
-                password
-        );
+        return authService.registerCustomer(name, email, phone, password);
 
     }
 
@@ -35,8 +27,7 @@ public class AuthController {
 
     }
 
-    public User login(String email,
-                      String password) {
+    public User login(String email, String password) {
 
         return authService.login(email,password);
 
